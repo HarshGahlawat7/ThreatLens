@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ SCAMSHIELD
+# 🛡️ ThreatLens
 
 **The ultimate threat detection agent.**
 
@@ -128,6 +128,6 @@ npm run dev
 
 <div align="center">
   <p className="font-mono text-[10px] uppercase tracking-widest">
-    © SCAMSHIELD_AGENT. ALL RIGHTS RESERVED.
+    © Threat Lens_AGENT. ALL RIGHTS RESERVED.
   </p>
 </div>
