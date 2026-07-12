@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ ThreatLens
+# 🛡️ Scam Shield
 
 **The ultimate threat detection agent.**
 
